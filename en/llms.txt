@@ -10,10 +10,11 @@ Decisions that need approval arrive on WhatsApp and are resolved in one tap. Set
 
 - **Respostas a avaliações** — a plataforma escreve a resposta no tom de voz da marca e publica no Perfil da Empresa, com aprovação por WhatsApp ou sem intervenção nenhuma.
 - **Posts e fotos** — criação e agendamento de publicações e imagens no Perfil da Empresa.
-- **Produtos e serviços** — catálogo sincronizado com o perfil, sem redigitação.
+- **Serviços** — catálogo sincronizado com o perfil, sem redigitação.
 - **Mapa de Presença** — medição da posição da empresa no Google Maps ponto a ponto na região de atendimento.
 - **Presença no Modo IA do Google** — verificação de como a empresa aparece nas respostas geradas por IA.
 - **Saúde do perfil** — score diário de completude, atividade e engajamento, com fila de ações prioritárias.
+- **Lembrete de feriado** — quando falta até duas semanas para um feriado, o resumo semanal no WhatsApp avisa e diz se o horário especial já foi informado no Google; no painel, quem cuida da empresa responde como vai funcionar e, se abrir em horário diferente ou fechar, o horário vai para o Google.
 - **Página Local** — página pública gerada a partir dos dados do Perfil da Empresa e mantida em sincronia.
 - **Captação de avaliações** — materiais impressos e digitais com QR code rastreável para pedir avaliação ao cliente.
 
@@ -59,6 +60,9 @@ Like yours. Before generating any reply, Fama Local uses the tone calibration yo
 
 ### Can I approve replies on WhatsApp?
 Yes. The new review arrives with a suggested reply for you to approve, edit or ignore. You also define which situations run automatically, without passing through you.
+
+### Does Fama Local let me know when a holiday is coming up?
+Yes. When a holiday is up to two weeks away, the weekly summary on WhatsApp lets you know and tells you whether the special hours have already been added on Google. In the dashboard, you say how you will operate; if you open at different hours or close, those hours go to Google. Fama Local does not change your hours on its own: you decide. The reminder applies during the free trial and the subscription, to those who have confirmed their WhatsApp, and follows the holiday calendar registered for the business's country, state and city.
 
 ### How much does it cost and what are credits?
 The Astro plan costs R$ 297 per month or R$ 2.970 per year for each connected business and includes 300 credits per month. Credits are used whenever Fama Local delivers a new AI creation or analysis, including in automations. A reply, text, title batch, or photo analysis costs 1 credit; a standalone image costs 5; and a complete post with text and image costs 10. WhatsApp messages, scheduling, publishing, manual replies, reading results already generated, and checks without AI generation do not deduct credits. Packs are available at 50 for R$ 19,90, 200 for R$ 59,90, and 500 for R$ 129,90.

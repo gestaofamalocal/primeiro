@@ -10,10 +10,11 @@ Las decisiones que exigen aprobación llegan por WhatsApp y se resuelven en un t
 
 - **Respostas a avaliações** — a plataforma escreve a resposta no tom de voz da marca e publica no Perfil da Empresa, com aprovação por WhatsApp ou sem intervenção nenhuma.
 - **Posts e fotos** — criação e agendamento de publicações e imagens no Perfil da Empresa.
-- **Produtos e serviços** — catálogo sincronizado com o perfil, sem redigitação.
+- **Serviços** — catálogo sincronizado com o perfil, sem redigitação.
 - **Mapa de Presença** — medição da posição da empresa no Google Maps ponto a ponto na região de atendimento.
 - **Presença no Modo IA do Google** — verificação de como a empresa aparece nas respostas geradas por IA.
 - **Saúde do perfil** — score diário de completude, atividade e engajamento, com fila de ações prioritárias.
+- **Lembrete de feriado** — quando falta até duas semanas para um feriado, o resumo semanal no WhatsApp avisa e diz se o horário especial já foi informado no Google; no painel, quem cuida da empresa responde como vai funcionar e, se abrir em horário diferente ou fechar, o horário vai para o Google.
 - **Página Local** — página pública gerada a partir dos dados do Perfil da Empresa e mantida em sincronia.
 - **Captação de avaliações** — materiais impressos e digitais com QR code rastreável para pedir avaliação ao cliente.
 
@@ -59,6 +60,9 @@ Con la tuya. Antes de generar cualquier respuesta, Fama Local usa la calibració
 
 ### ¿Puedo aprobar respuestas por WhatsApp?
 Sí. La nueva reseña llega con una respuesta sugerida para que apruebes, edites o ignores. También defines qué situaciones siguen automáticamente, sin pasar por ti.
+
+### ¿Fama Local avisa cuando se acerca un feriado?
+Sí. Cuando falta hasta dos semanas para un feriado, el resumen semanal por WhatsApp te avisa e indica si el horario especial ya se informó en Google. En el panel, respondes cómo vas a funcionar; si abres en un horario distinto o cierras, el horario va a Google. Fama Local no cambia el horario por su cuenta: quien decide eres tú. El aviso vale durante la prueba gratuita y la suscripción, para quienes confirmaron su WhatsApp, y sigue el calendario de feriados registrado para el país, el estado y la ciudad de la empresa.
 
 ### ¿Cuánto cuesta y qué son los créditos?
 El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos o análisis de foto cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
