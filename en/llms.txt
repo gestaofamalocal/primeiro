@@ -22,7 +22,7 @@ Decisions that need approval arrive on WhatsApp and are resolved in one tap. Set
 
 - Free 14-day trial, no credit card: 150 credits and 1 Business Profile, with every module unlocked.
 - Subscription: R$ 297 per month per connected business, or R$ 2.970 per year (equivalent to R$ 247,50 per month). Prices are in Brazilian reais.
-- Each connected business receives 300 credits per month. A review reply costs 1 credit; an image, 5; a complete post, 10; an AI Mode check, 2.
+- Each connected business receives 300 credits per month. A review reply costs 1 credit; an image, 5; a complete post, 10. Checks that involve no AI generation, such as the Google AI Mode check, use no credits.
 - One-off credit packs from R$ 19,90, when the month's volume calls for it.
 - When the trial ends without a subscription, the automatic actions stop — profile, business, tone of voice and history are all preserved.
 
@@ -67,6 +67,9 @@ Yes. When a holiday is up to two weeks away, the weekly summary on WhatsApp lets
 ### How much does it cost and what are credits?
 The Astro plan costs R$ 297 per month or R$ 2.970 per year for each connected business and includes 300 credits per month. Credits are used whenever Fama Local delivers a new AI creation or analysis, including in automations. A reply, text, title batch, or photo analysis costs 1 credit; a standalone image costs 5; and a complete post with text and image costs 10. WhatsApp messages, scheduling, publishing, manual replies, reading results already generated, and checks without AI generation do not deduct credits. Packs are available at 50 for R$ 19,90, 200 for R$ 59,90, and 500 for R$ 129,90.
 
+### I have more than one location, or I serve clients as an agency. How does it work?
+All businesses sit in the same dashboard, with a single login and a selector to switch between them. Each connected business is billed on the Astro plan, R$ 297 per month or R$ 2.970 per year, and has its own 300 monthly credits, which are not shared between businesses. Brand voice, alerts and who approves replies on WhatsApp are set per business. You can invite people who also manage the profile on Google, such as your team or the agency that looks after it. The free trial covers 1 Business Profile.
+
 ### How long does it take to see results?
 The organisation starts as soon as setup is complete. Replies, alerts and posts begin to happen continuously. Changes in map position need to be followed over time and also depend on factors outside Fama Local, such as competition, distance, relevance and Google's rules.
 
@@ -77,6 +80,7 @@ Access to Google depends on explicit authorisation, tokens are encrypted, data i
 
 - [Home page](https://www.famalocal.com.br/)
 - [Support and frequently asked questions](https://www.famalocal.com.br/suporte)
+- [For agencies and consultants](https://www.famalocal.com.br/agencias)
 - [Terms of Use](https://www.famalocal.com.br/termos)
 - [Privacy and data protection](https://www.famalocal.com.br/privacidade)
 - [Sign in or create an account](https://app.famalocal.com.br/login?lang=en)

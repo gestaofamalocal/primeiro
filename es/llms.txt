@@ -22,7 +22,7 @@ Las decisiones que exigen aprobación llegan por WhatsApp y se resuelven en un t
 
 - Prueba gratuita de 14 días, sin tarjeta de crédito: 150 créditos y 1 Perfil de Empresa, con todos los módulos liberados.
 - Suscripción: R$ 297 por mes por empresa conectada, o R$ 2.970 por año (equivale a R$ 247,50 por mes). Los precios están en reales brasileños.
-- Cada empresa conectada recibe 300 créditos por mes. Una respuesta a reseña cuesta 1 crédito; una imagen, 5; una publicación completa, 10; una verificación en el Modo IA, 2.
+- Cada empresa conectada recibe 300 créditos por mes. Una respuesta a reseña cuesta 1 crédito; una imagen, 5; una publicación completa, 10. Las verificaciones sin generación de IA, como la del Modo IA de Google, no usan créditos.
 - Paquetes sueltos de créditos desde R$ 19,90, cuando el volumen del mes lo exija.
 - Al terminar la prueba, si no hay suscripción, las acciones automáticas se detienen — perfil, empresa, tono de voz e historial se conservan.
 
@@ -67,6 +67,9 @@ Sí. Cuando falta hasta dos semanas para un feriado, el resumen semanal por What
 ### ¿Cuánto cuesta y qué son los créditos?
 El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos o análisis de foto cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
 
+### Tengo más de una sucursal o atiendo clientes como agencia. ¿Cómo funciona?
+Todas las empresas quedan en el mismo panel, con un único inicio de sesión y un selector para alternar entre ellas. Cada empresa conectada se cobra en el plan Astro, R$ 297 al mes o R$ 2.970 al año, y tiene sus propios 300 créditos mensuales, que no se reparten entre las empresas. El tono de voz, las alertas y quién aprueba las respuestas por WhatsApp se definen por empresa. Puedes invitar a quien también gestiona el perfil en Google, como tu equipo o la agencia que lo cuida. La prueba gratuita vale para 1 Perfil de Empresa.
+
 ### ¿Cuánto tarda en notarse el resultado?
 La organización empieza en cuanto se concluye la configuración. Respuestas, alertas y publicaciones pasan a ocurrir de forma continua. Los cambios de posición en el mapa hay que seguirlos a lo largo del tiempo y dependen también de factores externos a Fama Local, como la competencia, la distancia, la relevancia y las reglas de Google.
 
@@ -77,6 +80,7 @@ El acceso a Google depende de una autorización explícita, los tokens están ci
 
 - [Página de inicio](https://www.famalocal.com.br/)
 - [Soporte y preguntas frecuentes](https://www.famalocal.com.br/suporte)
+- [Para agencias y consultores](https://www.famalocal.com.br/agencias)
 - [Términos de Uso](https://www.famalocal.com.br/termos)
 - [Privacidad y protección de datos](https://www.famalocal.com.br/privacidade)
 - [Entrar o crear una cuenta](https://app.famalocal.com.br/login?lang=es)
