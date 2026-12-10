@@ -14,6 +14,7 @@ As decisões que exigem aprovação chegam por WhatsApp e são resolvidas em um 
 - **Mapa de Presença** — medição da posição da empresa no Google Maps ponto a ponto na região de atendimento.
 - **Presença no Modo IA do Google** — verificação de como a empresa aparece nas respostas geradas por IA.
 - **Saúde do perfil** — score diário de completude, atividade e engajamento, com fila de ações prioritárias.
+- **Consultor de IA** — conversa que lê os dados reais do perfil, aponta o que falta por área, com o mais grave primeiro e o link da tela onde se resolve, compara com as três primeiras empresas do mapa quando há medição e prepara rascunhos de post e inclusões de serviço que só seguem com a confirmação de quem cuida da empresa; cada mensagem usa 1 crédito.
 - **Lembrete de feriado** — quando falta até duas semanas para um feriado, o resumo semanal no WhatsApp avisa e diz se o horário especial já foi informado no Google; no painel, quem cuida da empresa responde como vai funcionar e, se abrir em horário diferente ou fechar, o horário vai para o Google.
 - **Página Local** — página pública gerada a partir dos dados do Perfil da Empresa e mantida em sincronia.
 - **Captação de avaliações** — materiais impressos e digitais com QR code rastreável para pedir avaliação ao cliente.
@@ -22,7 +23,7 @@ As decisões que exigem aprovação chegam por WhatsApp e são resolvidas em um 
 
 - Avaliação gratuita de 14 dias, sem cartão de crédito: 150 créditos e 1 Perfil da Empresa, com todos os módulos liberados.
 - Assinatura: R$ 297 por mês por empresa conectada, ou R$ 2.970 por ano (equivale a R$ 247,50 por mês).
-- Cada empresa conectada recebe 300 créditos por mês. Resposta a avaliação custa 1 crédito; imagem, 5; post completo, 10. Verificações sem geração de IA, como a do Modo IA do Google, não usam créditos.
+- Cada empresa conectada recebe 300 créditos por mês. Resposta a avaliação ou mensagem ao Consultor custa 1 crédito; imagem, 5; post completo, 10. Verificações sem geração de IA, como a do Modo IA do Google, não usam créditos.
 - Pacotes avulsos de créditos a partir de R$ 19,90, quando o volume do mês exigir.
 - Ao fim da avaliação, se não houver assinatura, as ações automáticas param — perfil, empresa, tom de voz e histórico permanecem preservados.
 
@@ -39,6 +40,9 @@ Sim. O Google permite que usuários sugiram alterações no nome, telefone, ende
 
 ### O que é a presença no Modo IA do Google?
 Quando alguém pesquisa no Google, uma resposta gerada por inteligência artificial pode aparecer antes dos resultados tradicionais, citando alguns negócios. A Fama Local verifica se a sua empresa aparece nessas respostas, mostra quem aparece em destaque no seu lugar e aponta quais pontos do seu perfil vale revisar.
+
+### O que é o Consultor de IA?
+É uma conversa sobre o seu perfil, aberta pelo botão no canto do painel. O Consultor consulta os dados reais da sua empresa — nota, avaliações, posição no mapa, posts e desempenho — antes de responder. Pergunte o que falta no seu perfil e ele mostra os pontos por área, com o mais grave primeiro e o link da tela onde cada um se resolve; quando há medição do Mapa de Presença, ele compara sua ficha com as três primeiras empresas do mapa. Ele também prepara rascunhos de post e inclusões de serviço, mas nada é feito sem a sua confirmação. Cada mensagem usa 1 crédito, inclusive quando ele só consulta os dados, e você pode apagar a conversa quando quiser.
 
 ### A Fama Local garante que eu fique em 1º lugar no Google?
 Não. A posição varia conforme localização, distância, relevância, concorrência e outros critérios do Google. A Fama Local ajuda a manter o perfil bem cuidado e mostra onde sua empresa aparece melhor ou pior.
@@ -65,7 +69,7 @@ Sim. A nova avaliação chega com uma resposta sugerida para você aprovar, edit
 Sim. Quando falta até duas semanas para um feriado, o resumo semanal no WhatsApp avisa e diz se o horário especial já foi informado no Google. No painel, você responde como vai funcionar; se abrir em horário diferente ou fechar, o horário vai para o Google. A Fama Local não muda o horário sozinha: quem decide é você. O aviso vale durante a avaliação gratuita e a assinatura, para quem confirmou o WhatsApp, e segue o calendário de feriados cadastrado para o país, o estado e a cidade da empresa.
 
 ### Quanto custa e o que são os créditos?
-O plano Astro custa R$ 297 por mês ou R$ 2.970 por ano, por empresa conectada, e inclui 300 créditos por mês. Créditos são usados sempre que a Fama Local entrega uma nova criação ou análise feita por IA, inclusive em automações. Uma resposta, texto, lote de títulos ou análise de foto custa 1 crédito; uma imagem avulsa custa 5; e um post completo com texto e imagem custa 10. Mensagens de WhatsApp, agendamentos, publicações, respostas manuais, leituras de resultados já gerados e verificações sem geração de IA não descontam créditos. Há pacotes de 50 por R$ 19,90, 200 por R$ 59,90 e 500 por R$ 129,90.
+O plano Astro custa R$ 297 por mês ou R$ 2.970 por ano, por empresa conectada, e inclui 300 créditos por mês. Créditos são usados sempre que a Fama Local entrega uma nova criação ou análise feita por IA, inclusive em automações. Uma resposta, texto, lote de títulos, análise de foto ou mensagem ao Consultor custa 1 crédito; uma imagem avulsa custa 5; e um post completo com texto e imagem custa 10. Mensagens de WhatsApp, agendamentos, publicações, respostas manuais, leituras de resultados já gerados e verificações sem geração de IA não descontam créditos. Há pacotes de 50 por R$ 19,90, 200 por R$ 59,90 e 500 por R$ 129,90.
 
 ### Tenho mais de uma unidade ou atendo clientes como agência. Como funciona?
 Todas as empresas ficam no mesmo painel, com um único login e um seletor para alternar entre elas. Cada empresa conectada é cobrada no plano Astro, R$ 297 por mês ou R$ 2.970 por ano, e tem os próprios 300 créditos mensais, que não se dividem entre as empresas. Tom de voz, alertas e quem aprova as respostas pelo WhatsApp são definidos por empresa. Você pode convidar quem também gerencia o perfil no Google, como sua equipe ou a agência que cuida dele. O teste grátis vale para 1 Perfil da Empresa.

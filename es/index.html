@@ -103,7 +103,7 @@
         "@id": "https://www.famalocal.com.br/#software"
       },
       "inLanguage": "pt-BR",
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-10"
     },
     {
       "@type": [
@@ -114,9 +114,9 @@
       "name": "Fama Local",
       "url": "https://www.famalocal.com.br/es/",
       "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "Gestão do Perfil da Empresa no Google e SEO local",
+      "applicationSubCategory": "Gestión del Perfil de Empresa en Google y SEO local",
       "operatingSystem": "Web",
-      "browserRequirements": "Requer navegador moderno e conexão com a internet",
+      "browserRequirements": "Requiere un navegador moderno y conexión a internet",
       "inLanguage": "pt-BR",
       "isAccessibleForFree": false,
       "provider": {
@@ -124,16 +124,17 @@
       },
       "description": "Software de gestión de Google My Business, hoy Perfil de Empresa en Google, con respuestas a reseñas preparadas por IA, aprobación por WhatsApp, publicación de posts y fotos, sincronización de catálogo, alerta de cambios en la ficha, Mapa de Presencia en Google Maps, verificación de presencia en el Modo IA de Google, salud del perfil y Página Local.",
       "featureList": [
-        "Respostas de avaliações preparadas por inteligência artificial",
-        "Aprovação de respostas pelo WhatsApp",
-        "Agendamento e publicação de posts e fotos",
-        "Sincronização de serviços com o Google",
-        "Alertas de alterações no perfil e de novos acessos, com decisão do titular sobre revogações",
-        "Mapa de Presença: posição no Google Maps medida ponto a ponto",
-        "Verificação de presença no Modo IA do Google",
-        "Pontuação de saúde do perfil",
+        "Respuestas a reseñas preparadas con inteligencia artificial",
+        "Aprobación de respuestas por WhatsApp",
+        "Publicaciones y fotos programadas y publicadas en el perfil",
+        "Sincronización de servicios con Google",
+        "Alertas de cambios en el perfil y de nuevos accesos, con decisión del titular sobre las revocaciones",
+        "Mapa de Presencia: posición en Google Maps medida punto por punto",
+        "Verificación de presencia en el Modo IA de Google",
+        "Puntuación de salud del perfil",
+        "Consultor de IA que analiza el perfil y dice lo que falta",
         "Página Local sincronizada",
-        "Captação de avaliações com QR Code e links rastreáveis"
+        "Captación de reseñas con código QR y enlaces rastreables"
       ],
       "offers": [
         {
@@ -211,6 +212,14 @@
         },
         {
           "@type": "Question",
+          "name": "¿Qué es el Consultor de IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una conversación sobre tu perfil, que se abre con el botón en la esquina del panel. El Consultor consulta los datos reales de tu empresa — calificación, reseñas, posición en el mapa, publicaciones y rendimiento — antes de responder. Pregunta qué le falta a tu perfil y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras empresas del mapa. También prepara borradores de publicación e inclusiones de servicio, pero nada se hace sin tu confirmación. Cada mensaje usa 1 crédito, incluso cuando solo consulta los datos, y puedes borrar la conversación cuando quieras."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Fama Local garantiza que quede en 1.º lugar en Google?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -278,7 +287,7 @@
           "name": "¿Cuánto cuesta y qué son los créditos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos o análisis de foto cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90."
+            "text": "El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos, análisis de foto o mensaje al Consultor cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90."
           }
         },
         {
@@ -584,7 +593,7 @@
                 </span>
               </div>
               <ul class="shot-list">
-                <li><span class="prio crit">crítico</span>Amplía la descripción (mínimo 200 caracteres)</li>
+                <li><span class="prio crit">crítico</span>Amplía la descripción (mínimo 250 caracteres)</li>
                 <li><span class="prio high">alto</span>Añade más fotos (2/5 mínimo recomendado)</li>
                 <li><span class="prio med">medio</span>Registra tus servicios en el perfil</li>
               </ul>
@@ -630,6 +639,25 @@
                   <span class="ai-source you"><i>2</i>Clínica Aurora — tu empresa</span>
                   <span class="ai-source"><i>3</i>Sorriso Ibirapuera</span>
                 </div>
+              </div>
+            </div>
+          </article>
+          <article class="feature-card wide">
+            <div class="wide-grid">
+              <div>
+                <span class="feature-icon"><svg class="icon"><use href="#i-message"/></svg></span>
+                <h3>Consultor de IA</h3>
+                <p>Un botón en la esquina del panel abre una conversación sobre tu perfil, y el Consultor responde con los datos reales de tu empresa. Pregunta qué falta y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras del mapa. También prepara borradores de publicación e inclusiones de servicio, que solo siguen adelante con tu confirmación. Cada mensaje usa 1 crédito.</p>
+                <span class="feature-tag">Diagnóstico en una pregunta</span>
+              </div>
+              <div class="shot" role="img" aria-label="Conversación con el Consultor: ante la pregunta sobre qué le falta al perfil, señala el horario de atención no informado, dos reseñas sin respuesta y el botón del sitio web que abre Instagram, cada punto con el enlace a la pantalla donde se resuelve">
+                <div class="shot-head"><b>Consultor</b><span class="shot-live"><i></i>Datos de hoy</span></div>
+                <div class="ai-query"><svg class="icon"><use href="#i-message"/></svg> ¿Qué le falta a mi perfil?</div>
+                <ul class="shot-list">
+                  <li>Horario de atención no informado<em>Editar perfil</em></li>
+                  <li>2 reseñas sin respuesta<em>Reseñas</em></li>
+                  <li>El botón del sitio web abre Instagram: usa un sitio propio<em>Página Local</em></li>
+                </ul>
               </div>
             </div>
           </article>
@@ -769,7 +797,7 @@
             <p>300 créditos por mes para cada empresa, con acceso a todos los módulos.</p>
             <div class="credit-box">
               <strong>300 créditos, en resultado práctico</strong>
-              <p>Con 300 créditos, la empresa recibe hasta 300 respuestas de IA, 60 imágenes individuales, 30 publicaciones completas o cualquier combinación. Respuesta de IA, texto, lote de títulos o análisis de foto: 1 · Imagen individual: 5 · Publicación completa con texto e imagen: 10. Las automatizaciones usan este saldo al mismo precio: 2 publicaciones automáticas por semana suman cerca de 80–90 créditos al mes.</p>
+              <p>Con 300 créditos, la empresa recibe hasta 300 respuestas de IA, 60 imágenes individuales, 30 publicaciones completas o cualquier combinación. Respuesta de IA, texto, lote de títulos, análisis de foto o mensaje al Consultor: 1 · Imagen individual: 5 · Publicación completa con texto e imagen: 10. Las automatizaciones usan este saldo al mismo precio: 2 publicaciones automáticas por semana suman cerca de 80–90 créditos al mes.</p>
             </div>
             <ul class="plan-list">
               <li>Respuestas a reseñas</li>
@@ -780,6 +808,7 @@
               <li>Mapa de Presencia</li>
               <li>Presencia en el Modo IA de Google</li>
               <li>Salud del perfil y prioridades</li>
+              <li>Consultor de IA</li>
               <li>Página Local</li>
               <li>Captación de reseñas y prueba social</li>
             </ul>
@@ -832,6 +861,10 @@
             <div class="faq-answer" id="faq-3"><p>Cuando alguien busca en Google, puede aparecer una respuesta generada por inteligencia artificial antes de los resultados tradicionales, citando algunos negocios. Fama Local verifica si tu empresa aparece en esas respuestas, muestra quién aparece destacado en tu lugar y señala qué puntos de tu perfil conviene revisar.</p></div>
           </details>
           <details class="faq-item">
+            <summary class="faq-question"><span>¿Qué es el Consultor de IA?</span><span class="faq-plus"></span></summary>
+            <div class="faq-answer" id="faq-17"><p>Es una conversación sobre tu perfil, que se abre con el botón en la esquina del panel. El Consultor consulta los datos reales de tu empresa — calificación, reseñas, posición en el mapa, publicaciones y rendimiento — antes de responder. Pregunta qué le falta a tu perfil y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras empresas del mapa. También prepara borradores de publicación e inclusiones de servicio, pero nada se hace sin tu confirmación. Cada mensaje usa 1 crédito, incluso cuando solo consulta los datos, y puedes borrar la conversación cuando quieras.</p></div>
+          </details>
+          <details class="faq-item">
             <summary class="faq-question"><span>¿Fama Local garantiza que quede en 1.º lugar en Google?</span><span class="faq-plus"></span></summary>
             <div class="faq-answer" id="faq-4"><p>No. La posición varía según la ubicación, la distancia, la relevancia, la competencia y otros criterios de Google. Fama Local ayuda a mantener el perfil bien cuidado y muestra dónde aparece tu empresa mejor o peor.</p></div>
           </details>
@@ -865,7 +898,7 @@
           </details>
           <details class="faq-item">
             <summary class="faq-question"><span>¿Cuánto cuesta y qué son los créditos?</span><span class="faq-plus"></span></summary>
-            <div class="faq-answer" id="faq-8"><p>El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos o análisis de foto cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.</p></div>
+            <div class="faq-answer" id="faq-8"><p>El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos, análisis de foto o mensaje al Consultor cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.</p></div>
           </details>
           <details class="faq-item">
             <summary class="faq-question"><span>Tengo más de una sucursal o atiendo clientes como agencia. ¿Cómo funciona?</span><span class="faq-plus"></span></summary>

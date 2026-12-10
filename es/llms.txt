@@ -8,21 +8,22 @@ Las decisiones que exigen aprobación llegan por WhatsApp y se resuelven en un t
 
 ## Qué hace la plataforma
 
-- **Respostas a avaliações** — a plataforma escreve a resposta no tom de voz da marca e publica no Perfil da Empresa, com aprovação por WhatsApp ou sem intervenção nenhuma.
-- **Posts e fotos** — criação e agendamento de publicações e imagens no Perfil da Empresa.
-- **Serviços** — catálogo sincronizado com o perfil, sem redigitação.
-- **Mapa de Presença** — medição da posição da empresa no Google Maps ponto a ponto na região de atendimento.
-- **Presença no Modo IA do Google** — verificação de como a empresa aparece nas respostas geradas por IA.
-- **Saúde do perfil** — score diário de completude, atividade e engajamento, com fila de ações prioritárias.
-- **Lembrete de feriado** — quando falta até duas semanas para um feriado, o resumo semanal no WhatsApp avisa e diz se o horário especial já foi informado no Google; no painel, quem cuida da empresa responde como vai funcionar e, se abrir em horário diferente ou fechar, o horário vai para o Google.
-- **Página Local** — página pública gerada a partir dos dados do Perfil da Empresa e mantida em sincronia.
-- **Captação de avaliações** — materiais impressos e digitais com QR code rastreável para pedir avaliação ao cliente.
+- **Respuestas a reseñas** — la plataforma escribe la respuesta con el tono de voz de la marca y la publica en el Perfil de Empresa, con aprobación por WhatsApp o sin ninguna intervención.
+- **Publicaciones y fotos** — creación y programación de publicaciones e imágenes en el Perfil de Empresa.
+- **Servicios** — catálogo sincronizado con el perfil, sin volver a escribirlo.
+- **Mapa de Presencia** — medición punto por punto de la posición de la empresa en Google Maps en su zona de atención.
+- **Presencia en el Modo IA de Google** — verificación de cómo aparece la empresa en las respuestas generadas por IA.
+- **Salud del perfil** — puntuación diaria de completitud, actividad e interacción, con una cola de acciones prioritarias.
+- **Consultor de IA** — conversación que lee los datos reales del perfil, señala lo que falta por área, con lo más grave primero y el enlace a la pantalla donde se resuelve, compara con las tres primeras empresas del mapa cuando hay medición y prepara borradores de publicación e inclusiones de servicio que solo siguen adelante con la confirmación de quien gestiona la empresa; cada mensaje usa 1 crédito.
+- **Recordatorio de feriado** — cuando faltan hasta dos semanas para un feriado, el resumen semanal por WhatsApp avisa y dice si el horario especial ya se informó en Google; en el panel, quien gestiona la empresa responde cómo va a funcionar y, si abre en otro horario o cierra, el horario va a Google.
+- **Página Local** — página pública generada a partir de los datos del Perfil de Empresa y mantenida en sincronía.
+- **Captación de reseñas** — materiales impresos y digitales con código QR rastreable para pedir una reseña al cliente.
 
 ## Prueba gratuita y suscripción
 
 - Prueba gratuita de 14 días, sin tarjeta de crédito: 150 créditos y 1 Perfil de Empresa, con todos los módulos liberados.
 - Suscripción: R$ 297 por mes por empresa conectada, o R$ 2.970 por año (equivale a R$ 247,50 por mes). Los precios están en reales brasileños.
-- Cada empresa conectada recibe 300 créditos por mes. Una respuesta a reseña cuesta 1 crédito; una imagen, 5; una publicación completa, 10. Las verificaciones sin generación de IA, como la del Modo IA de Google, no usan créditos.
+- Cada empresa conectada recibe 300 créditos por mes. Una respuesta a reseña o un mensaje al Consultor cuesta 1 crédito; una imagen, 5; una publicación completa, 10. Las verificaciones sin generación de IA, como la del Modo IA de Google, no usan créditos.
 - Paquetes sueltos de créditos desde R$ 19,90, cuando el volumen del mes lo exija.
 - Al terminar la prueba, si no hay suscripción, las acciones automáticas se detienen — perfil, empresa, tono de voz e historial se conservan.
 
@@ -39,6 +40,9 @@ Sí. Google permite que los usuarios sugieran cambios en el nombre, el teléfono
 
 ### ¿Qué es la presencia en el Modo IA de Google?
 Cuando alguien busca en Google, puede aparecer una respuesta generada por inteligencia artificial antes de los resultados tradicionales, citando algunos negocios. Fama Local verifica si tu empresa aparece en esas respuestas, muestra quién aparece destacado en tu lugar y señala qué puntos de tu perfil conviene revisar.
+
+### ¿Qué es el Consultor de IA?
+Es una conversación sobre tu perfil, que se abre con el botón en la esquina del panel. El Consultor consulta los datos reales de tu empresa — calificación, reseñas, posición en el mapa, publicaciones y rendimiento — antes de responder. Pregunta qué le falta a tu perfil y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras empresas del mapa. También prepara borradores de publicación e inclusiones de servicio, pero nada se hace sin tu confirmación. Cada mensaje usa 1 crédito, incluso cuando solo consulta los datos, y puedes borrar la conversación cuando quieras.
 
 ### ¿Fama Local garantiza que quede en 1.º lugar en Google?
 No. La posición varía según la ubicación, la distancia, la relevancia, la competencia y otros criterios de Google. Fama Local ayuda a mantener el perfil bien cuidado y muestra dónde aparece tu empresa mejor o peor.
@@ -65,7 +69,7 @@ Sí. La nueva reseña llega con una respuesta sugerida para que apruebes, edites
 Sí. Cuando falta hasta dos semanas para un feriado, el resumen semanal por WhatsApp te avisa e indica si el horario especial ya se informó en Google. En el panel, respondes cómo vas a funcionar; si abres en un horario distinto o cierras, el horario va a Google. Fama Local no cambia el horario por su cuenta: quien decide eres tú. El aviso vale durante la prueba gratuita y la suscripción, para quienes confirmaron su WhatsApp, y sigue el calendario de feriados registrado para el país, el estado y la ciudad de la empresa.
 
 ### ¿Cuánto cuesta y qué son los créditos?
-El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos o análisis de foto cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
+El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos, análisis de foto o mensaje al Consultor cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
 
 ### Tengo más de una sucursal o atiendo clientes como agencia. ¿Cómo funciona?
 Todas las empresas quedan en el mismo panel, con un único inicio de sesión y un selector para alternar entre ellas. Cada empresa conectada se cobra en el plan Astro, R$ 297 al mes o R$ 2.970 al año, y tiene sus propios 300 créditos mensuales, que no se reparten entre las empresas. El tono de voz, las alertas y quién aprueba las respuestas por WhatsApp se definen por empresa. Puedes invitar a quien también gestiona el perfil en Google, como tu equipo o la agencia que lo cuida. La prueba gratuita vale para 1 Perfil de Empresa.
