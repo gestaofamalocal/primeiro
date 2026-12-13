@@ -30,19 +30,31 @@ Las decisiones que exigen aprobación llegan por WhatsApp y se resuelven en un t
 ## Preguntas frecuentes
 
 ### ¿Qué hace exactamente Fama Local?
-Fama Local ayuda a cuidar tu Perfil de Empresa en Google de forma continua: sigue reseñas e información importante, prepara contenido, lleva decisiones a WhatsApp y muestra dónde aparece tu empresa en la zona.
+Fama Local cuida de la rutina de tu Perfil de Empresa en Google sin que contrates una agencia: prepara las respuestas a las reseñas para que las apruebes por WhatsApp, mantiene la agenda de publicaciones con las fotos reales que envías, vigila la información de la ficha y muestra dónde aparece tu empresa en la región.
+
+### ¿Necesito abrir algún panel?
+En el día a día, casi nunca. La aprobación de las respuestas y el resumen semanal llegan a tu WhatsApp. El panel es donde haces la configuración inicial guiada, envías las fotos del negocio, decides sobre un cambio señalado por el Blindaje y consultas el historial cuando quieras.
+
+### ¿Necesito aprender a usar IA o escribir prompts?
+No. Defines el tono de tu empresa una vez, en un cuestionario de opción múltiple de la configuración guiada. Después, Fama Local prepara y tú apruebas, editas o ignoras.
+
+### ¿Cómo entran las fotos de mi negocio?
+Envías un lote de fotos reales — fachada, equipo, detrás de escena, el trabajo en marcha — y Fama Local las distribuye por la agenda, a partir del día de la semana que prefieras. Si la semana queda sin foto prevista, el resumen semanal por WhatsApp lo muestra. Las fotos se envían en el panel.
+
+### ¿Esto sustituye a una agencia?
+Sustituye la rutina que una agencia haría en tu Perfil de Empresa en Google: responder reseñas, mantener la agenda de publicaciones, seguir los cambios de la ficha y la presencia en el mapa. No sustituye la estrategia de marketing, el tráfico pago, la gestión de redes sociales ni la creación de marca.
 
 ### ¿Qué es la gestión de Google My Business?
 Es el trabajo continuo de mantener el Perfil de Empresa en Google completo, actualizado y activo, incluyendo reseñas, publicaciones, fotos, servicios y seguimiento de la visibilidad local. Google My Business es el nombre por el que el producto todavía se conoce ampliamente.
 
 ### ¿Alguien puede cambiar la información de mi empresa en Google?
-Sí. Google permite que los usuarios sugieran cambios en el nombre, el teléfono, la dirección, el horario, la categoría y el sitio web de tu empresa, y esas sugerencias pueden aplicarse sin avisar al propietario. El Blindaje de Fama Local compara el perfil con la copia de referencia de tu empresa y te avisa por WhatsApp y en el panel en cuanto detecta un cambio, mostrando cómo estaba la información antes y cómo está ahora. Nombre, teléfono, dirección, horario y categoría no se revierten automáticamente porque cambiar esos campos puede activar una nueva validación del perfil por parte de Google y dejar a tu empresa fuera del aire; la decisión es tuya. El sitio externo es la excepción: ese vuelve solo. Las invitaciones de terceros para asumir la propiedad de la ficha se rechazan automáticamente.
+Sí. Google permite que los usuarios sugieran cambios en el nombre, el teléfono, la dirección, el horario, la categoría y el sitio web de tu empresa, y esas sugerencias pueden aplicarse sin avisar al propietario. El Blindaje de Fama Local compara el perfil con la copia de referencia de tu empresa y te avisa por WhatsApp y en el panel en cuanto detecta un cambio, mostrando cómo estaba la información antes y cómo está ahora. Nombre, teléfono, dirección, horario y categoría no se revierten automáticamente porque cambiar esos campos puede activar una nueva validación del perfil por parte de Google y dejar a tu empresa fuera del aire; la decisión es tuya, en el panel. El sitio externo es la excepción: ese vuelve solo. Las invitaciones de terceros para asumir la propiedad de la ficha se rechazan automáticamente.
 
 ### ¿Qué es la presencia en el Modo IA de Google?
 Cuando alguien busca en Google, puede aparecer una respuesta generada por inteligencia artificial antes de los resultados tradicionales, citando algunos negocios. Fama Local verifica si tu empresa aparece en esas respuestas, muestra quién aparece destacado en tu lugar y señala qué puntos de tu perfil conviene revisar.
 
 ### ¿Qué es el Consultor de IA?
-Es una conversación sobre tu perfil, que se abre con el botón en la esquina del panel. El Consultor consulta los datos reales de tu empresa — calificación, reseñas, posición en el mapa, publicaciones y rendimiento — antes de responder. Pregunta qué le falta a tu perfil y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras empresas del mapa. También prepara borradores de publicación e inclusiones de servicio, pero nada se hace sin tu confirmación. Cada mensaje usa 1 crédito, incluso cuando solo consulta los datos, y puedes borrar la conversación cuando quieras.
+Es un recurso opcional, para quien quiera abrir el panel: una conversación sobre tu perfil, que se abre con el botón en la esquina de la pantalla. El Consultor consulta los datos reales de tu empresa — calificación, reseñas, posición en el mapa, publicaciones y rendimiento — antes de responder. Pregunta qué le falta a tu perfil y te muestra los puntos por área, con lo más grave primero y el enlace a la pantalla donde se resuelve cada uno; cuando hay medición del Mapa de Presencia, compara tu ficha con las tres primeras empresas del mapa. También prepara borradores de publicación e inclusiones de servicio, pero nada se hace sin tu confirmación. Cada mensaje usa 1 crédito, incluso cuando solo consulta los datos, y puedes borrar la conversación cuando quieras.
 
 ### ¿Fama Local garantiza que quede en 1.º lugar en Google?
 No. La posición varía según la ubicación, la distancia, la relevancia, la competencia y otros criterios de Google. Fama Local ayuda a mantener el perfil bien cuidado y muestra dónde aparece tu empresa mejor o peor.
@@ -50,35 +62,38 @@ No. La posición varía según la ubicación, la distancia, la relevancia, la co
 ### ¿Tengo que dar mi contraseña de Google?
 No. La conexión se hace mediante la autorización oficial de Google. Tu contraseña no se comparte con Fama Local, los tokens de acceso están cifrados y el acceso puede revocarse desde tu cuenta de Google.
 
+### ¿La integración con WhatsApp es oficial?
+Sí. Los mensajes salen por la API oficial de WhatsApp Business, de Meta, y la conexión con tu perfil usa la autorización oficial de Google, sin que compartas tu contraseña.
+
+### ¿Cómo funciona la prueba gratuita y qué pasa al final de los 14 días?
+Son 14 días con 150 créditos para una empresa, con todos los módulos liberados — alcanza para hasta 150 respuestas a reseñas, o una combinación con publicaciones e imágenes. No pedimos tarjeta de crédito: no se cobra nada automáticamente y no hay nada que cancelar. El día 15, si no te suscribes, el acceso al panel se suspende y Fama Local deja de generar y publicar respuestas, publicaciones e imágenes. La Página Local sale de línea —salvo que Fama Local decida mantenerla publicada— y el widget de reseñas deja de mostrarse mientras la cuenta esté sin plan. No se borra nada de inmediato: la empresa conectada, el tono de voz configurado, el historial de reseñas, las alertas y las respuestas ya publicadas en Google se guardan durante al menos 12 meses sin plan — después, siempre con aviso por correo 30 días antes, los datos de la cuenta se anonimizan, como describe la Política de Privacidad. Si te suscribes dentro de ese plazo, las automatizaciones vuelven a funcionar; lo que estaba programado y venció durante la suspensión vuelve a borrador para que lo revises.
+
 ### ¿Cómo saben qué servicios ofrece mi empresa?
 Fama Local lee los servicios que ya están en tu Perfil de Empresa en Google y, a partir de la categoría de tu negocio, muestra los tipos de servicio que Google acepta para ella. Son candidatos, no afirmaciones: quien confirma lo que la empresa realmente ofrece eres tú. La búsqueda de un término en tu zona tampoco se convierte en servicio automáticamente — que la gente busque algo no significa que tu empresa lo haga.
 
 ### ¿Fama Local puede añadir servicios automáticamente a mi Perfil?
 No. Un servicio solo va a tu Perfil en Google después de que confirmes que la empresa lo ofrece. Fama Local sugiere y organiza, pero la afirmación sobre lo que hace tu negocio siempre es tuya. Si marcas que no ofreces un servicio sugerido, deja de aparecer.
 
-### ¿Cómo funciona la prueba gratuita y qué pasa al final de los 14 días?
-Son 14 días con 150 créditos para una empresa, con todos los módulos liberados — alcanza para hasta 150 respuestas a reseñas, o una combinación con publicaciones e imágenes. No pedimos tarjeta de crédito: no se cobra nada automáticamente y no hay nada que cancelar. El día 15, si no te suscribes, el acceso al panel se suspende y Fama Local deja de generar y publicar respuestas, publicaciones e imágenes. La Página Local sale de línea —salvo que Fama Local decida mantenerla publicada— y el widget de reseñas deja de mostrarse mientras la cuenta esté sin plan. No se borra nada de inmediato: la empresa conectada, el tono de voz configurado, el historial de reseñas, las alertas y las respuestas ya publicadas en Google se guardan durante al menos 12 meses sin plan — después, siempre con aviso por correo 30 días antes, los datos de la cuenta se anonimizan, como describe la Política de Privacidad. Si te suscribes dentro de ese plazo, las automatizaciones vuelven a funcionar; lo que estaba programado y venció durante la suspensión vuelve a borrador para que lo revises.
-
 ### ¿La IA va a responder con la cara de mi empresa o con un texto genérico?
 Con la tuya. Antes de generar cualquier respuesta, Fama Local usa la calibración de tono que tú mismo definiste en un cuestionario de 15 preguntas de opción múltiple: nivel de formalidad, quién firma la respuesta, extensión, uso de emoji, cómo tratar una crítica y qué debe sentir el cliente al leerla. Cada respuesta además tiene en cuenta la puntuación y el comentario concreto de ese cliente, así que no existe un mensaje estándar repetido. Puedes rehacer el cuestionario cuando quieras en Configuración, Tono de Voz, y aprobar o editar cada respuesta antes de publicar en las situaciones que elijas.
 
 ### ¿Puedo aprobar respuestas por WhatsApp?
-Sí. La nueva reseña llega con una respuesta sugerida para que apruebes, edites o ignores. También defines qué situaciones siguen automáticamente, sin pasar por ti.
+Sí. La nueva reseña llega con una respuesta sugerida para que apruebes, edites o ignores ahí mismo, sin abrir el panel. También defines qué situaciones siguen automáticamente, sin pasar por ti.
 
 ### ¿Fama Local avisa cuando se acerca un feriado?
 Sí. Cuando falta hasta dos semanas para un feriado, el resumen semanal por WhatsApp te avisa e indica si el horario especial ya se informó en Google. En el panel, respondes cómo vas a funcionar; si abres en un horario distinto o cierras, el horario va a Google. Fama Local no cambia el horario por su cuenta: quien decide eres tú. El aviso vale durante la prueba gratuita y la suscripción, para quienes confirmaron su WhatsApp, y sigue el calendario de feriados registrado para el país, el estado y la ciudad de la empresa.
 
 ### ¿Cuánto cuesta y qué son los créditos?
-El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos, análisis de foto o mensaje al Consultor cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
+El plan Astro cuesta R$ 297 al mes o R$ 2.970 al año por cada empresa conectada e incluye 300 créditos al mes. Los créditos se usan siempre que Fama Local entrega una nueva creación o análisis hecho con IA, incluso en automatizaciones. Una respuesta, texto, lote de títulos, análisis de foto o mensaje al Consultor cuesta 1 crédito; una imagen individual cuesta 5; y una publicación completa con texto e imagen cuesta 10. Los mensajes de WhatsApp, la programación, la publicación, las respuestas manuales, la lectura de resultados ya generados y las verificaciones sin generación de IA no descuentan créditos. Dos publicaciones automáticas por semana suman cerca de 80 a 90 créditos al mes; el resto cubre las respuestas a reseñas. Si un mes pide más, hay paquetes de 50 por R$ 19,90, 200 por R$ 59,90 y 500 por R$ 129,90.
 
 ### Tengo más de una sucursal o atiendo clientes como agencia. ¿Cómo funciona?
-Todas las empresas quedan en el mismo panel, con un único inicio de sesión y un selector para alternar entre ellas. Cada empresa conectada se cobra en el plan Astro, R$ 297 al mes o R$ 2.970 al año, y tiene sus propios 300 créditos mensuales, que no se reparten entre las empresas. El tono de voz, las alertas y quién aprueba las respuestas por WhatsApp se definen por empresa. Puedes invitar a quien también gestiona el perfil en Google, como tu equipo o la agencia que lo cuida. La prueba gratuita vale para 1 Perfil de Empresa.
+Todas las empresas quedan en el mismo panel, con un único inicio de sesión y un selector para alternar entre ellas. Cada empresa conectada se cobra en el plan Astro, R$ 297 al mes o R$ 2.970 al año, y tiene sus propios 300 créditos mensuales, que no se reparten entre las empresas. El tono de voz, las alertas y quién aprueba las respuestas por WhatsApp se definen por empresa. Puedes invitar a quien también gestiona el perfil en Google, como tu equipo o la agencia que lo cuida. La prueba gratuita vale para 1 Perfil de Empresa. Mira cómo funciona para agencias y consultores.
 
 ### ¿Cuánto tarda en notarse el resultado?
 La organización empieza en cuanto se concluye la configuración. Respuestas, alertas y publicaciones pasan a ocurrir de forma continua. Los cambios de posición en el mapa hay que seguirlos a lo largo del tiempo y dependen también de factores externos a Fama Local, como la competencia, la distancia, la relevancia y las reglas de Google.
 
 ### ¿Cómo trata Fama Local la privacidad y la protección de datos?
-El acceso a Google depende de una autorización explícita, los tokens están cifrados, los datos se usan para prestar las funciones contratadas y el titular puede solicitar información sobre tratamiento, corrección o eliminación por los canales de soporte.
+El acceso a Google depende de una autorización explícita, los tokens están cifrados, los datos se usan para prestar las funciones contratadas y puedes solicitar información sobre tratamiento, corrección o eliminación por los canales de soporte. Consulta la Política de Privacidad y Protección de Datos para más detalles.
 
 ## Enlaces
 
